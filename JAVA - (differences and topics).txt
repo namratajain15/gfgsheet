@@ -1,0 +1,28 @@
+JAVA - (differences and topics)
+overloading and overriding 
+abstract class and interfaces
+default methods
+static nested class and non static class
+wrapper classes
+exception, error and bug
+checked exception and unchecked exception
+throw and throws
+custom exception
+marker interface
+string why immutable?
+synchronization
+string, string buffer and string builder
+hashcode() and equals()
+exception handling
+oops concepts
+Collections - set, list, hashtable,map
+concurrent hashmap
+internal working of hashmap
+multithreading
+multithreading with synchronization
+interthreaded communication
+lambda expression and lambda expression with functional interface
+method reference
+Stream API and operations
+design patterns in java
+solid principles
